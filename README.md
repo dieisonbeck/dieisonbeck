@@ -2,25 +2,30 @@
 
 **Engenheiro de Software Sênior** com mais de 17 anos de experiência construindo sistemas corporativos robustos, arquiteturas escaláveis e soluções de missão crítica.
 
-Atuação atual na **Bionexo** e trajetória sólida em empresas globais como a **Philips**, unindo engenharia de backend, arquitetura distribuída, desenvolvimento full stack e inteligência artificial aplicada.
+Atuação atual na **Bionexo** e trajetória sólida em empresas globais como a **Philips**, unindo engenharia de backend, arquitetura distribuída, engenharia de dados e inteligência artificial aplicada.
 
 🌐 **Site & Portfólio:** [dieisonbeck.dev.br](https://dieisonbeck.dev.br/)
 💼 **LinkedIn:** [linkedin.com/in/dieisonbeck](https://www.linkedin.com/in/dieisonbeck)
 
 ---
 
-### Áreas de Atuação & Stack Principal
+### Projetos & Produtos em Destaque
 
-- **Backend & Core Systems:** Java, Spring, Hibernate, Node.js, APIs REST, Node-RED
-- **Frontend:** React, Angular, TypeScript, HTML5 Canvas
-- **Arquitetura & Infraestrutura:** Microsserviços, Sistemas Distribuídos, Docker, DevOps, SQL Server, MySQL
-- **Dados & IA Aplicada:** Web Crawlers, Mineração de Dados, Classificação Probabilística, Automação e Workflows com IA
+- **[Cosmos of Sound](https://dieisonbeck.dev.br/cosmos/)** *(ao vivo)* — Aplicação interativa em **HTML5 Canvas 2D + Node.js** que transforma **6.882 gêneros musicais** em um universo navegável de galáxias, planetas e artistas com previews instantâneos e agregação em cascata de múltiplas fontes.
+- **Qualitei** — Plataforma de **inteligência de dados** aplicada a cenários comerciais e estratégicos, focada no uso inteligente de dados para leitura de mercado, priorização e apoio à tomada de decisão.
+- **CNPJ API** — API dedicada sobre a base nacional de **CNPJ da Receita Federal** para consultas em baixa latência, enriquecimento de dados empresariais e qualificação automatizada de leads.
+- **Agro API** — API independente para integração e consulta à base nacional de imóveis rurais (**SICAR/CAR** e **SIGEF/INCRA**) e futuras bases públicas do agronegócio.
+- **Denúncia Certa** — Plataforma **SaaS multi-tenant** de canal de denúncias corporativo com foco em compliance, confidencialidade, rastreabilidade e governança.
+- **Virou Som** — Produto digital completo para criação de músicas e jingles personalizados com **inteligência artificial generativa**.
 
 ---
 
-### Projeto em Destaque
+### Stack Principal
 
-- **[Cosmos of Sound](https://dieisonbeck.dev.br/cosmos/)** — Aplicação interativa construída em **HTML5 Canvas 2D + Node.js** que transforma **6.882 gêneros musicais** em um universo navegável de galáxias, planetas e artistas com previews instantâneos.
+- **Backend & APIs:** Java, Spring, Hibernate, Node.js, TypeScript, APIs REST, Node-RED
+- **Frontend:** React, Angular, HTML5 Canvas
+- **Arquitetura & Dados:** Microsserviços, Sistemas Distribuídos, ETL, Web Crawlers, Docker, DevOps, SQL Server, MySQL
+- **IA Aplicada:** Workflows e Agentes de IA, Classificação Probabilística, IA Generativa, Automação
 
 ---
 
