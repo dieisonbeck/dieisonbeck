@@ -16,7 +16,7 @@ Atuação atual na **Bionexo** e trajetória sólida em empresas globais como a 
 - **CNPJ API** — API dedicada sobre a base nacional de **CNPJ da Receita Federal** para consultas em baixa latência, enriquecimento de dados empresariais e qualificação automatizada de leads.
 - **Agro API** — API independente para integração e consulta à base nacional de imóveis rurais (**SICAR/CAR** e **SIGEF/INCRA**) e futuras bases públicas do agronegócio.
 - **[Denúncia Certa](https://denunciacerta.com.br/)** *(ao vivo)* — Plataforma **SaaS multi-tenant** de canal de denúncias corporativo com foco em compliance, confidencialidade, rastreabilidade e governança.
-- **Virou Som** — Produto digital completo para criação de músicas e jingles personalizados com **inteligência artificial generativa**.
+- **[Virou Som](https://virousom.com.br/)** *(ao vivo)* — Produto digital completo para criação de músicas e jingles personalizados com **inteligência artificial generativa**.
 
 ---
 
