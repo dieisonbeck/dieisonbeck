@@ -31,6 +31,7 @@ Atuação atual na **Bionexo** e trajetória sólida em empresas globais como a 
 
 ### Artigos Recentes
 
+- [Como estruturar uma API rápida com a base pública de CNPJ da Receita Federal](https://dieisonbeck.dev.br/artigos/api-base-cnpj-receita-federal-postgresql-enriquecimento-leads.html)
 - [Transformei 6.882 gêneros musicais em um universo navegável](https://dieisonbeck.dev.br/artigos/cosmos-of-sound-generos-musicais.html)
 - [A IA está aumentando sua produtividade ou diminuindo sua autonomia como desenvolvedor?](https://dieisonbeck.dev.br/artigos/ia-produtividade-ou-autonomia-desenvolvedor.html)
 - [Ainda precisamos aprender uma linguagem de programação?](https://dieisonbeck.dev.br/artigos/ainda-precisamos-aprender-linguagem-programacao.html)
